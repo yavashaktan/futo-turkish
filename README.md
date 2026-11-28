@@ -1,6 +1,11 @@
+**🇬🇧 English** | [🇹🇷 Türkçe](README.tr.md)
+
 # futo-turkish
 
-Turkish on-device AI models and reproducible training pipelines for **FUTO Keyboard** & **FUTO Voice Input**.
+Turkish on-device AI models, AOSP dictionary, and reproducible training pipelines for **FUTO Keyboard** & **FUTO Voice Input**.
+
+* **Pre-built Models (Hugging Face):** https://huggingface.co/haktanyavas/futo-turkish
+* **Pre-built Models (GitHub Releases):** https://github.com/yavashaktan/futo-turkish/releases/tag/v1.0.0
 
 ## 1. Voice Input (`voice/`) — Turkish Whisper + ACFT
 
