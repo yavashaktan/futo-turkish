@@ -1,0 +1,13 @@
+personal/
+ref/
+dist/
+*.db
+*.crypt15
+*.gguf
+*.bin
+*.combined
+*.combined.gz
+__pycache__/
+*.pyc
+.DS_Store
+benchmarks/lm_eval_personal.json

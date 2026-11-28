@@ -1,0 +1,64 @@
+[
+  {
+    "model": "ggml-whisper-small-tr-acft-q8_0.bin",
+    "dynamic_ac": true,
+    "num_samples": 30,
+    "wer": 22.2,
+    "wer_uncased": 20.4,
+    "cer": 5.0,
+    "avg_sec_per_clip": 1.476,
+    "preview": [
+      {
+        "ref": "Aynı ay, başka bir yolcu uçağı Meşhed'deki bir pisti aşarak bir duvara çarptı ve on yedi kişinin ölümüne neden oldu.",
+        "pred": "Aynı ay başka bir yolcu uçağı meş etteki bir piste aşarak bir duvara çarptı ve 17 kişinin ölümüne neden oldu."
+      },
+      {
+        "ref": "Romantizm; Goethe, Fichte ve Schlegel gibi yazarlardan geçen geniş bir kültürel determinizm özelliği taşıyordu.",
+        "pred": "Romantizin, göte, pihte ve şile gel gibi yazarlardan geçen geniş bir kültürel determinizin özelliği taşıyordu."
+      },
+      {
+        "ref": "Japonya'nın nükleer ajansına göre, tesiste radyoaktif sezyum ve iyodin tespit edildi.",
+        "pred": "Japonya'nın nükleer agensine göre tesiste radioaktif sezrüm ve iodin tespit edile."
+      },
+      {
+        "ref": "Bu teoriler, bazı insanların yaptıkları şeyleri arzu etmelerine sebebiyet veren şeylere ve çevrelerindeki şeylerin onlara belirli şeyleri yapıp yapmamasına sebep olan şeyler ile ilgilenir.",
+        "pred": "Bu teoriler bazı insanların yaptıkları şeyleri arzu etmelerine sebebiyet veren şeylere ve çevrelerindeki şeylerin onlara belirli şeyleri yapıp yapmamasına sebep olan şeyler ile ilgilenir."
+      },
+      {
+        "ref": "Avrupa nispeten küçük ama birçok bağımsız ülkenin bulunduğu bir kıtadır. Normal şartlar altında, birden fazla ülkeyi gezmek birçok vize uygulamalarından ve pasaport kontrollerinden geçmek anlamına gelmektedir.",
+        "pred": "Avrupa nispeden küçük ama bir çok bağımsız ülkenin bulunduğu bir kıtılır. Normal şartlar altında birden fazla ülkeyi gezmek bir çok bize uygulananlarından ve pasaport kontrollerinden geçmek anlamına gelmektedir."
+      }
+    ]
+  },
+  {
+    "model": "ggml-whisper-small-tr-acft-q5_0.bin",
+    "dynamic_ac": true,
+    "num_samples": 30,
+    "wer": 23.47,
+    "wer_uncased": 21.84,
+    "cer": 5.27,
+    "avg_sec_per_clip": 1.725,
+    "preview": [
+      {
+        "ref": "Aynı ay, başka bir yolcu uçağı Meşhed'deki bir pisti aşarak bir duvara çarptı ve on yedi kişinin ölümüne neden oldu.",
+        "pred": "Aynı ay başka bir yolcu uçağı meşetteki bir piste aşarak bir duvara çarptı ve 17 kişinin ölümüne neden oldu."
+      },
+      {
+        "ref": "Romantizm; Goethe, Fichte ve Schlegel gibi yazarlardan geçen geniş bir kültürel determinizm özelliği taşıyordu.",
+        "pred": "Romantizin, göte, pihte ve şile gel gibi yazarlardan geçen geniş bir kültürel determinizin özelliği taşıyordu."
+      },
+      {
+        "ref": "Japonya'nın nükleer ajansına göre, tesiste radyoaktif sezyum ve iyodin tespit edildi.",
+        "pred": "Japonya'nın nükleer agensine göre tesiste radioaktif sezrüm ve iodin tespit edile."
+      },
+      {
+        "ref": "Bu teoriler, bazı insanların yaptıkları şeyleri arzu etmelerine sebebiyet veren şeylere ve çevrelerindeki şeylerin onlara belirli şeyleri yapıp yapmamasına sebep olan şeyler ile ilgilenir.",
+        "pred": "Bu teoriler bazı insanların yaptıkları şeyleri arzu etmelerine sebebiyet veren şeylere ve çevrelerindeki şeylerin onlara belirli şeyleri yapıp yapmamasına sebep olan şeyler ile ilgilenir."
+      },
+      {
+        "ref": "Avrupa nispeten küçük ama birçok bağımsız ülkenin bulunduğu bir kıtadır. Normal şartlar altında, birden fazla ülkeyi gezmek birçok vize uygulamalarından ve pasaport kontrollerinden geçmek anlamına gelmektedir.",
+        "pred": "Avrupa nispeden küçük ama bir çok bağımsız ülkenin bulunduğu bir kıtılır. Normal şartlar altında birden fazla ülkeyi gezmek bir çok bize uygulananlarından ve pasaport kontrollerinden geçmek anlamına gelmektedir."
+      }
+    ]
+  }
+]

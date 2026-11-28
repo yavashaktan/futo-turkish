@@ -1,0 +1,191 @@
+{
+  "gguf": {
+    "gguf_version": 2,
+    "kv_count": 29,
+    "tensor_count": 75,
+    "features": "base_v1 inverted_space xbu_char_autocorrect_v1 char_embed_mixing_v1",
+    "size_mb": 61.49
+  },
+  "autocorrect": {
+    "total": 25,
+    "top1_correct": 21,
+    "top1_pct": 84.0,
+    "details": [
+      {
+        "ctx": "",
+        "typed": "slm",
+        "expected": "selam",
+        "pred": "Slam",
+        "ok": false
+      },
+      {
+        "ctx": "",
+        "typed": "mrb",
+        "expected": "merhaba",
+        "pred": "Meb",
+        "ok": false
+      },
+      {
+        "ctx": "",
+        "typed": "tmm",
+        "expected": "tamam",
+        "pred": "Tüm",
+        "ok": false
+      },
+      {
+        "ctx": "",
+        "typed": "tesekkurler",
+        "expected": "teşekkürler",
+        "pred": "Teşekkürler",
+        "ok": true
+      },
+      {
+        "ctx": "",
+        "typed": "gorusuruz",
+        "expected": "görüşürüz",
+        "pred": "görüşürüz",
+        "ok": true
+      },
+      {
+        "ctx": "Bugün hava çok ",
+        "typed": "guzel",
+        "expected": "güzel",
+        "pred": "güzel",
+        "ok": true
+      },
+      {
+        "ctx": "Yarın sabah ",
+        "typed": "gelyorum",
+        "expected": "geliyorum",
+        "pred": "geliyorum",
+        "ok": true
+      },
+      {
+        "ctx": "Bunu hiç ",
+        "typed": "bilmiyom",
+        "expected": "bilmiyorum",
+        "pred": "bilmiyorum",
+        "ok": true
+      },
+      {
+        "ctx": "Çok ",
+        "typed": "onemli",
+        "expected": "önemli",
+        "pred": "önemli",
+        "ok": true
+      },
+      {
+        "ctx": "Dışarıda ",
+        "typed": "yagmur",
+        "expected": "yağmur",
+        "pred": "yağmur",
+        "ok": true
+      },
+      {
+        "ctx": "Türkçe klavye ",
+        "typed": "calisiyor",
+        "expected": "çalışıyor",
+        "pred": "çalışıyor",
+        "ok": true
+      },
+      {
+        "ctx": "Akşam ",
+        "typed": "gorusmek",
+        "expected": "görüşmek",
+        "pred": "görüşmek",
+        "ok": true
+      },
+      {
+        "ctx": "Şimdi ",
+        "typed": "gidiyom",
+        "expected": "gidiyorum",
+        "pred": "gidiyom",
+        "ok": false
+      },
+      {
+        "ctx": "Bence bu ",
+        "typed": "dogru",
+        "expected": "doğru",
+        "pred": "doğru",
+        "ok": true
+      },
+      {
+        "ctx": "Sana ",
+        "typed": "soyledim",
+        "expected": "söyledim",
+        "pred": "söyledim",
+        "ok": true
+      },
+      {
+        "ctx": "Benim ",
+        "typed": "bilgisayr",
+        "expected": "bilgisayar",
+        "pred": "bilgisayar",
+        "ok": true
+      },
+      {
+        "ctx": "Üniversitede ",
+        "typed": "ogrenci",
+        "expected": "öğrenci",
+        "pred": "öğrenci",
+        "ok": true
+      },
+      {
+        "ctx": "Neden ",
+        "typed": "boyle",
+        "expected": "böyle",
+        "pred": "böyle",
+        "ok": true
+      },
+      {
+        "ctx": "Seninle ",
+        "typed": "konusmak",
+        "expected": "konuşmak",
+        "pred": "konuşmak",
+        "ok": true
+      },
+      {
+        "ctx": "Lütfen ",
+        "typed": "bekle",
+        "expected": "bekle",
+        "pred": "bekle",
+        "ok": true
+      },
+      {
+        "ctx": "Her şey ",
+        "typed": "yolunda",
+        "expected": "yolunda",
+        "pred": "yolunda",
+        "ok": true
+      },
+      {
+        "ctx": "İyi ",
+        "typed": "geceler",
+        "expected": "geceler",
+        "pred": "geceler",
+        "ok": true
+      },
+      {
+        "ctx": "Kolay ",
+        "typed": "gelsin",
+        "expected": "gelsin",
+        "pred": "gelsin",
+        "ok": true
+      },
+      {
+        "ctx": "Gerçekten ",
+        "typed": "harika",
+        "expected": "harika",
+        "pred": "harika",
+        "ok": true
+      },
+      {
+        "ctx": "Yani ",
+        "typed": "aslında",
+        "expected": "aslında",
+        "pred": "aslında",
+        "ok": true
+      }
+    ]
+  }
+}
